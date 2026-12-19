@@ -1,0 +1,51 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Development backups
+backups/
+*_backup.py
+*_before_*.py
+*_working_*.py
+
+# Local database
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Generated reports
+reports/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Model weights
+*.gguf
+*.safetensors
+*.pt
+*.onnx
+
+# Logs and testing cache
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
